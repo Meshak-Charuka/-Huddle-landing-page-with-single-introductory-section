@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: hsl(257, 40%, 49%);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.desktop-contener {
+    display: none;
+}
+
+.mobile-conntner {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.mobile-conntner .header {
+    position: absolute;
+}
+
+.mobile-conntner div.logo img {
+    width: 100px;
+    margin: 20px;
+}
+
+.mobile-conntner div.hero-image {
+    margin: 20px;
+}
+
+.mobile-conntner div.hero-text {
+    margin: 20px;
+    text-align: center;
+}
+
+.mobile-conntner div.hero-text h2 {
+    color: white;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+
+.mobile-conntner div.hero-text p {
+    font-weight: 100;
+    color: white;
+}
+
+.mobile-conntner div.button {
+    margin: 20px;
+    text-align: center;
+}
+
+.mobile-conntner div.button button {
+    padding: 10px;
+    margin: 20px;
+    width: 150px;
+    border-radius: 2em;
+    border: none;
+    outline: none;
+    color: hsl(257, 40%, 49%);
+    cursor: pointer;
+}
+
+.mobile-conntner div.social-media {
+    width: 90%;
+    display: flex;
+    font-size: 20px;
+    margin: 20px;
+    gap: 10px;
+    justify-content: center;
+}
+
+
+.mobile-conntner div.facebook,
+.mobile-conntner div.twitter,
+.mobile-conntner div.instagram {
+    cursor: pointer;
+    padding: 8px;
+    font-size: 12px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 50%;
+    color: white;
+}
+
+@media (min-width: 1200px) {
+
+    /* hidding Mobile */
+    .mobile-conntner {
+        display: none;
+    }
+
+    .desktop-contener {
+        display: block;
+    }
+
+    /* start of desktop */
+    body {
+        background-image: url(images/bg-desktop.svg);
+        background-repeat: no-repeat;
+        background-size: contain;
+        width: 100%;
+        height: 100vh;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .desktop-contener div.logo {
+        margin: 40px;
+    }
+
+    .desktop-contener div.logo img {
+        width: 150px;
+    }
+
+    .desktop-contener div.middle {
+        display: flex;
+    }
+
+    .desktop-contener div.middle div.hero {
+        margin: 30px;
+    }
+
+    .desktop-contener div.middle div.hero img {
+        width: 550px;
+
+    }
+
+    .desktop-contener div.middle div.hero-text {
+        margin: 65px 0px 0px 40px;
+        width: 550px;
+    }
+
+    .desktop-contener div.middle div.hero-text h1,
+    .desktop-contener div.middle div.hero-text p {
+        margin: 20px;
+    }
+
+    .desktop-contener div.middle div.hero-text h1 {
+        color: white;
+    }
+
+    .desktop-contener div.middle div.hero-text p {
+        font-weight: 100;
+        color: white;
+
+    }
+
+    .desktop-contener div.middle div.hero-text button {
+        margin: 30px;
+        padding: 10px;
+        width: 130px;
+        border-radius: 2rem;
+        outline: none;
+        border: none;
+        color: hsl(257, 40%, 49%);
+        cursor: pointer;
+    }
+
+    .desktop-contener div.middle div.hero-text button:hover {
+        background-color: hsl(300, 69%, 71%);
+        color: white;
+    }
+
+    .desktop-contener div.SocialMedia {
+        width: 85%;
+        display: flex;
+        gap: 25px;
+        justify-content: end;
+        margin: 10px;
+    }
+
+    .desktop-contener div.SocialMedia div.facebook,
+    .desktop-contener div.SocialMedia div.twitter,
+    .desktop-contener div.SocialMedia div.instagram {
+        cursor: pointer;
+        padding: 8px;
+        font-size: 12px;
+        border: 1px solid rgb(255, 255, 255);
+        border-radius: 50%;
+        color: white;
+    }
+
+    .desktop-contener div.SocialMedia div.facebook:hover,
+    .desktop-contener div.SocialMedia div.twitter:hover,
+    .desktop-contener div.SocialMedia div.instagram:hover {
+        border: 1px solid hsl(300, 69%, 71%);
+    }
+
+    .desktop-contener div.SocialMedia div.facebook i:hover,
+    .desktop-contener div.SocialMedia div.twitter i:hover,
+    .desktop-contener div.SocialMedia div.instagram i:hover {
+        color: hsl(300, 69%, 71%);
+    }
+}
